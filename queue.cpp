@@ -57,7 +57,21 @@ class Queues //kelas Queue
             return;
         }
         cout<< "\nThe element deleted from the queue is: " << queue_array[FRONT] << "\n";
-        
+
+        //cek antrian jika hanya memiliki satu elemen
+        if (FRONT == REAR)
+        {
+            FRONT = -1;
+            REAR = 1;
+        }
+        else
+        {
+            //jika elemen yg dihapus berada di akhir aray, kmbali ke awal array
+            if(FRONT == max - 1)
+                FRONT = 0;
+            else
+                FRONT = FRONT + 1;    
+        }
     }
 
 }
