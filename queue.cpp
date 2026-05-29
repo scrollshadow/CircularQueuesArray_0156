@@ -15,7 +15,7 @@ class Queues //kelas Queue
         REAR = -1;
     }
 
-    void insert()
+    void insert()//fungsi input
     {
         int num;
         cout << "Enter a Number: ";
