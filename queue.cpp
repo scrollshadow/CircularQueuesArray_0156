@@ -8,7 +8,7 @@ class Queues //kelas Queue
     int FRONT, REAR;//Menambahkan variabel FRONT dan REAR
     int queue_array[max];//Menambahkan array queue
 
-    public:
+    public://Menambahkan public section
     Queues()
     {
         FRONT = -1;
