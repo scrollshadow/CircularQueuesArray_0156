@@ -3,7 +3,7 @@ using namespace std;
 
 class Queues //kelas Queue
 {
-    private:
+    private://private section
     static const int max = 3;
     int FRONT, REAR;
     int queue_array[max];
