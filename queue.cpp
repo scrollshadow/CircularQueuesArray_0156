@@ -5,7 +5,7 @@ class Queues //kelas Queue
 {
     private://private section
     static const int max = 3;
-    int FRONT, REAR;
+    int FRONT, REAR;//Menambahkan variabel FRONT dan REAR
     int queue_array[max];
 
     public:
