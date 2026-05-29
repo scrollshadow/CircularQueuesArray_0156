@@ -29,6 +29,13 @@ class Queues //kelas Queue
             return;
         }
 
+        //cek antrian kosng
+        if (FRONT == -1)
+        {
+            FRONT = 0;
+            REAR = 0;
+        }
+
 
     }
 
