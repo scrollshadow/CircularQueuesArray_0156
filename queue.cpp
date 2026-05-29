@@ -9,7 +9,7 @@ class Queues //kelas Queue
     int queue_array[max];//Menambahkan array queue
 
     public://Menambahkan public section
-    Queues()
+    Queues()//comsturcktor Queue
     {
         FRONT = -1;
         REAR = -1;
